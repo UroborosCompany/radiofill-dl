@@ -55,13 +55,3 @@
 
 Требования: Windows 10 или 11, 64-бит. Около 600 МБ места на диске.
 Программа не показывает рекламу и не собирает никаких данных.
-
--------------------------------------------------------------------------------
-ENGLISH, briefly
--------------------------------------------------------------------------------
-Run RadioFill_DL_<version>_setup.exe. If Windows SmartScreen says "Windows protected
-your PC", click "More info" → "Run anyway" (the program is not code-signed).
-No admin rights needed; nothing else to download — everything is included.
-Portable: unzip RadioFill_DL_<version>_portable.zip anywhere and run "RadioFill DL.exe".
-To update, install the new version over the old one; your library is kept.
-The interface language is set in Settings → «Язык / Language».
