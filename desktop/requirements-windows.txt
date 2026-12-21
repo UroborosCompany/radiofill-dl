@@ -1,0 +1,9 @@
+# Необязательно (только Windows): системная панель мультимедиа — плитка с обложкой и названием
+# при нажатии медиаклавиш, ⏮ ⏯ ⏭ и перемотка в «Быстрых настройках» и на экране блокировки.
+# Без этих пакетов программа работает, а медиаклавиши перехватываются через RegisterHotKey.
+winrt-runtime; sys_platform == "win32"
+winrt-Windows.Foundation; sys_platform == "win32"
+winrt-Windows.Foundation.Collections; sys_platform == "win32"
+winrt-Windows.Media; sys_platform == "win32"
+winrt-Windows.Media.Playback; sys_platform == "win32"
+winrt-Windows.Storage.Streams; sys_platform == "win32"

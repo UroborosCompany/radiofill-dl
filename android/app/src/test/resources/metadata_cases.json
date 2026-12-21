@@ -1,0 +1,266 @@
+{
+"parse": [
+{
+"raw": "Artist - Title",
+"station": "",
+"artist": "Artist",
+"title": "Title"
+},
+{
+"raw": "Кино - Группа крови",
+"station": "",
+"artist": "Кино",
+"title": "Группа крови"
+},
+{
+"raw": "Êèíî - Ãðóïïà êðîâè",
+"station": "",
+"artist": "Кино",
+"title": "Группа крови"
+},
+{
+"raw": "ÐÑÐ¸Ð²ÐµÑ - Ð¼Ð¸Ñ",
+"station": "",
+"artist": "Привет",
+"title": "мир"
+},
+{
+"raw": "StreamTitle='Daft Punk - One More Time';",
+"station": "",
+"artist": "Daft Punk",
+"title": "One More Time"
+},
+{
+"raw": "Adele - text=\"Hello\" song_spot=\"M\" MediaBaseId=\"123\"",
+"station": "",
+"artist": "Adele",
+"title": "Hello"
+},
+{
+"raw": "Радио Икс - Лучшая музыка",
+"station": "Радио Икс",
+"artist": null,
+"title": null
+},
+{
+"raw": "Радио Икс - Artist - Title",
+"station": "Радио Икс",
+"artist": "Artist",
+"title": "Title"
+},
+{
+"raw": "Smooth Jazz 24",
+"station": "Smooth Jazz 24",
+"artist": null,
+"title": null
+},
+{
+"raw": "Smooth Jazz 24 Live",
+"station": "Smooth Jazz 24",
+"artist": null,
+"title": null
+},
+{
+"raw": "advertisement",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Реклама",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "www.radio.com",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "visit radiox.de now",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "12345",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Unknown",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Unknown - Unknown",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "  - ",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Track 3",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "On Air",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "в эфире",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Новости",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Queen - Bohemian Rhapsody [NEW]",
+"station": "",
+"artist": "Queen",
+"title": "Bohemian Rhapsody"
+},
+{
+"raw": "Muse - Uprising (03:45)",
+"station": "",
+"artist": "Muse",
+"title": "Uprising"
+},
+{
+"raw": "Sting – Shape of My Heart",
+"station": "",
+"artist": "Sting",
+"title": "Shape of My Heart"
+},
+{
+"raw": "Artist | Title",
+"station": "",
+"artist": "Artist",
+"title": "Title"
+},
+{
+"raw": "Just A Title",
+"station": "",
+"artist": "",
+"title": "Just A Title"
+},
+{
+"raw": "A",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Artist - ",
+"station": "",
+"artist": "",
+"title": "Artist"
+},
+{
+"raw": " - Title",
+"station": "",
+"artist": "",
+"title": "Title"
+},
+{
+"raw": "Би-2 - Полковнику никто не пишет #1234",
+"station": "",
+"artist": "Би-2",
+"title": "Полковнику никто не пишет"
+},
+{
+"raw": "Ария — Беспечный ангел (HD)",
+"station": "",
+"artist": "Ария",
+"title": "Беспечный ангел"
+},
+{
+"raw": "Лиса Ветра - Тёплый ветер",
+"station": "Lo-Fi Café",
+"artist": "Лиса Ветра",
+"title": "Тёплый ветер"
+},
+{
+"raw": "Lo-Fi Café - Chill beats",
+"station": "Lo-Fi Café",
+"artist": null,
+"title": null
+},
+{
+"raw": "Artist - Lo-Fi Café",
+"station": "Lo-Fi Café",
+"artist": null,
+"title": null
+},
+{
+"raw": "[AD] Buy now",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Ad: something",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "News",
+"station": "",
+"artist": null,
+"title": null
+},
+{
+"raw": "Pink Floyd / Time",
+"station": "",
+"artist": "Pink Floyd",
+"title": "Time"
+},
+{
+"raw": "Moby ~ Porcelain",
+"station": "",
+"artist": "Moby",
+"title": "Porcelain"
+}
+],
+"keys": [
+{
+"artist": "Queen",
+"title": "Bohemian Rhapsody (Remastered 2011)",
+"key": "queen|bohemian rhapsody"
+},
+{
+"artist": "Ёлка",
+"title": "Прованс feat. Кто-то",
+"key": "елка|прованс"
+},
+{
+"artist": "AC/DC",
+"title": "Back In Black - Live",
+"key": "ac dc|back in black"
+},
+{
+"artist": "Би-2",
+"title": "Полковнику никто не пишет [Official Video]",
+"key": "би 2|полковнику никто не пишет"
+}
+]
+}
