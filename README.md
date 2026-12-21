@@ -23,7 +23,6 @@
 <p align="center">
   <img src="docs/screenshots/desktop_home.png" width="68%" alt="RadioFill DL на Windows">
   &nbsp;
-  <img src="docs/screenshots/android_home.png" width="24%" alt="RadioFill DL на Android">
 </p>
 
 ## ✨ Возможности
@@ -113,13 +112,6 @@
 
 Настройки, станции, плейлисты и записи при обновлении сохраняются.
 
-## 📂 Что где лежит
-
-| Папка | Что внутри |
-|---|---|
-| `desktop/` | программа для Windows: исходники и тесты |
-| `android/` | приложение для Android: исходники и тесты |
-| `docs/` | картинки для этой страницы |
 
 ## 🔒 Приватность
 
@@ -139,10 +131,3 @@
 RadioFill DL - независимый некоммерческий проект. Он не связан с YouTube, Google или радиостанциями и не одобрен ими. Все названия и товарные знаки принадлежат их владельцам.
 
 Пользуйтесь программой в соответствии с правилами сервисов и законами вашей страны. Записи эфира предназначены только для личного прослушивания.
-
----
-
-<p align="center">
-  <a href="https://github.com/UroborosCompany"><img src="docs/uroboros.png" width="140" alt="Uroboros Company"></a><br>
-  Сделано в <a href="https://github.com/UroborosCompany"><b>Uroboros Company</b></a> 🐉
-</p>
